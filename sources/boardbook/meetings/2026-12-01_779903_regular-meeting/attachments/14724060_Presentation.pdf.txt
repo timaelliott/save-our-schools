@@ -1,0 +1,529 @@
+Portland Public Schools
+ERS Budget Benchmarking
+Fall 2026
+ERS partners with states and districts across the
+country to transform resource use in education.
+
+
+
+
+                                        Current District Partners (Jan 2025–Jun 2026)
+                                        Current State Partners (Jan 2025–Jun 2026)
+
+                                        Past District Partners
+
+                                        Past State Partners
+
+
+
+
+                                                                                 2
+This report focuses on "how                Student
+                                          Outcomes
+much" but also exploring
+"how well" resources are
+being used (or could be used)
+                                       Student & Staff
+to support desired student
+                                        Experiences
+experiences enables districts
+to identify the best path
+forward that supports student
+                                How                 How
+outcomes and financial
+                                Much                Well
+sustainability.
+                                       Resources           3
+    How to Engage in Comparative Data
+
+Comparison data:
+
+•    Relatively high or low staffing compared to cohort districts is not inherently
+     good or bad, just a starting point for inquiry
+•    The value in comparison data is not just seeing the difference between
+     districts or over time, it is the meaning-making and discussion it engenders
+
+What about best practice?
+• Comparison districts are used to represent staffing patterns in districts
+    with similar contexts. They are not intended to represent best practices or
+    district benchmarks.
+• There is limited research that suggests a ‘right amount’ of spending or
+    staffing across functions. Instead, research is much clearer about the ways in
+    which resources are used.
+• Where supported by research, we provide recommended best-practice ratios
+    and long-term ranges to contextualize data effectively.
+                                                                                      4
+   ERS selects comparison districts based on district size,
+   student need, and average school size
+                    Portland 2026       Portland 2025           Median              District A             District B   District C   District D   District E   District F   District G   District H
+
+ Enrollment
+  (District-            39,805              40,511               44,923              24,104                 30,326       41,669       44,311       45,535       49,041       64,279       74,624
+ Managed)
+   % FRL
+                         43%*                49%*                 46%                 27%                  100%^^         34%*        100%*          --**        83%          58%           --**
+ (Adjusted)
+ % Econ Dis
+                          27%                 30%                 58%                 27%                  100%^^         21%          66%         58%**         83%          58%         53%**
+(Unadjusted)
+
+   % ELL                  9%                  10%                 15%                  9%                    12%          14%          24%          14%          15%          28%          20%
+
+
+  % SWD                   16%                 17%                 14%                 14%                    25%          14%          17%          14%          12%          14%          15%
+
+% Students in
+    Self-
+                          1%                   1%                  4%                  6%                     7%           2%           5%           2%           5%           2%           4%
+ Contained
+  Settings
+
+ Average
+                          484                 493                  517                 482                   334          584          397          847          516          517          866
+School Size
+
+      Note: * CEP metric adjusted using a 1.6 multiplier ** PIP metric has no known adjustment to FRL
+                                                                                                                                                                                                      5
+      ^^ District reports 100% of students as eligible for free and reduced meals under the CEP program.
+ Even while selecting for these dimensions, and adjusting for district size, overall
+ staffing levels vary based on state and local context
+
+                                                                                              Total FTE by District                                      How to read: If District H had the same enrollment
+                               2025 to           Median to
+                                                                                                                                                          as your district, but retained their staffing levels,
+                                2026              2026                                (Adjusted to your district’s enrollment)                                    they would employ 5,729 FTE.
+                                                                                                       5,981
+                                -5.3%              -12.1%                                                                           5,540                                             5,729
+                                                              5,046                                                 5,161
+                                                                                                                                                                        4,932
+                                          4,687                                                                                                        4,665
+                      4,437                                                                4,383                                                                                                  4,295
+
+
+
+
+                    Portland            Portland             Median                      District A   District B   District C    District D         District E         District F   District G   District H
+                     2026                2025
+
+   K-12
+                       40K                 41K                  45K                       24K          30K           42K            44K                46K               49K          64K          75K
+Enrollment
+
+     Source: Budgeted Staffing and School Enrollment Files by District
+                                                                                                                                Districts ordered by size throughout                                          6
+     Note: * Total enrollment reflects both in-district and out-of-district schools
+  Executive Summary
+
+• As enrollment declines, Portland Public Schools (PPS) has made a 5.3% reduction in budgeted staff included in this
+  analysis from SY25-26 to SY26-27.
+       o School-based staffing was reduced by 5.1%
+       o Central-office-based staffing was reduced by 15%
+
+
+• In SY26-27, PPS has 7.0% of all staff in “Leadership & Management” (central-office-based roles), a decrease from
+  7.8% in SY25-26 and 7.5% in SY21-22 vs 6.1% median
+
+
+• While overall spans of control are in-line with local and national comparison districts, Portland has one additional
+  reporting layer between principals and the superintendent than three similarly sized west-coast districts.
+
+
+                                                                                                                         7
+       To identify the nature of district staffing and compare districts
+       to each other, ERS applies a standard coding structure
+                                                                                                                                                                                                          ERS Comparison Database Range
+                                True district
+                                “overhead”
+
+                                                                                                District Governance,                               Examples:
+                                                                                                Management of the                          Chiefs, Assistant Directors,                                                                 Portland
+                                                               Leadership &                  support services provide to                     Business Operations                               2.7%                                              7.0%                    9.7%
+                                                               Management                              Schools                              Analysts, HR Associates
+  On central office budgets
+
+
+
+
+                                                                                                 All FTEs that provide
+                                                                                                support to schools but                            Examples:
+                                                                                              generally on as-needed or                     Help desk/tech support                             1.6%                                     6.7%                             12.7%
+                                                                  Shared
+                                                                                                     irregular basis
+                                                                 Services
+
+                                                                                               All FTEs not reported at
+                                   Resources used in schools
+
+
+
+
+                                                                                                schools, but play out in                           Examples:                                   0.8%           1.2%                                                       32.2%
+                                                                                               schools on a regular and                           ESL teachers
+                                                                School on
+                                                                                                   predictable basis
+                                                                 Central
+
+
+                                                                                              All FTEs allocated directly                       Examples:
+On school
+
+
+
+
+                                                                                                                                                                                             57.0%                                                                       92.4%
+ budgets
+
+
+
+
+                                                                                               to schools in the district                 Teachers, APs, Principals                                                                                 85.1%
+                                                                 School                             expenditures
+                                                                Reported
+
+                              * Note: our typical spending coding treats Psychologists, OT/PT/ST services as School Reported or School on Central, however, given differences in approaches to contracting out staff, these are placed in the Shared Services category     8
+                              for this analysis. Historical ranges include data from 40+ districts ERS has studied from 2010 to present.
+An effective district office plays three critical roles in supporting
+schools and students
+
+ERS' experience working with school systems points to three essential responsibilities: excellence, equity, and
+efficiency.
+
+
+ 01                                               02                                               03
+ EXCELLENCE                                       EQUITY                                           EFFICIENCY
+ Define, Support &                                Advance Equity                                   Leverage Economies
+ Measure Excellence                               Across Schools                                   of Scale
+
+ Establish clear expectations for quality,        Ensure students with similar needs have          Deliver shared services and capabilities
+ provide schools with the support they            access to comparable resources,                  efficiently, reducing duplication and
+ need, and monitor progress toward                opportunities, and experiences,                  freeing resources for schools and
+ student outcomes.                                regardless of the school they attend.            students.
+
+
+ The goal is to ensure district office resources and capabilities are aligned to effectively support schools, meet student needs, and
+ advance district priorities.
+                                                                                                                                              9
+   PPS has reduced the percent of all staff in Leadership &
+   Management to 7% in the SY26-27 budget
+                                                                                                                                                 Leadership & Management includes all staff whose day-to-day
+                                       % of Overall Staffing in Leadership & Management                                                         work sits at central office rather than schools (e.g., Chiefs, Assistant
+                                                                                                                                                     Directors, Business Operations Analysts, HR Associates).
+                                      7.8%
+                                                       7.5%                                                                                                                                       7.6%
+                                                                                                                                                           7.3%
+                     7.0%                                                                               7.0%
+                                                                                                                         6.5%
+                                                                       6.1%
+                                                                                                                                                                                     5.7%
+
+
+                                                                                                                                          4.0%
+                                                                                                                                                                                                               3.6%
+                                                                                                                                                                        3.2%
+
+
+
+
+                   Portland         Portland        Portland          Median                          District A      District B       District C        District D   District E   District F   District G   District H
+                    2026             2025            2021
+   K-12
+                     40K              41K             43K              45K                               24K             30K              42K              44K          46K          49K          64K          75K
+Enrollment
+     Source: Budgeted Staffing and School Enrollment Files by District
+                                                                                                                                                                                                                          10
+     Note: The decrease from 7.8% to 7.0% of all staff in Leadership & Management is the equivalent of a 15% reduction in FTE from 368 FTE to 312 FTE.
+District enrollment is one of the drivers of variation for the % of district
+FTE in central office, but not the only one
+                                                                         % of Total District FTE on Leadership & Management by District Size
+                                                                                        PPS comparison district               Other districts in ERS database
+                                                       10
+     % Total District FTE on Leadership & Management
+
+
+
+
+                                                       9
+                                                       8          Portland 25-26   Portland 21-22
+                                                       7                           Portland 26-27
+                                                       6
+                                                       5
+                                                       4
+                                                       3
+                                                       2
+                                                       1
+                                                       0
+                                                            0   20,000       40,000          60,000     80,000      100,000        120,000     140,000      160,000   180,000
+
+                                                                                                            Enrollment
+                                                                                                                                                                                11
+  Sources: Budgeted Staffing and School Enrollment Files by District; ERS Comp Database
+Research Base on Spans of Control
+
+Meier & Bohte (2000): Span of Control in Public Organizations (which applies the more widely studied Luther Gulik’s Note on Theory of
+Organization) studied hundreds of Texas school districts to empirically test whether the number of subordinates per manager affects
+organizational performance.
+
+Key Takeaway #1: span of control matters, but there is no single optimal ratio. What drives the right span depends on:
+
+•   Task complexity: Complex work requiring close coordination benefits from narrower spans
+
+•   Subordinate skill/autonomy: highly skilled, self-directing teams can support wider spans effectively
+
+•   Organizational goals: what “performance” means shapes the right structure
+
+Key Takeaway #2: Excessive administrative layers between leadership and frontline staff harm organizational performance. They found that too
+many management layers slow decision-making, distort communication, and drain resources from service delivery, with measurable effects on
+outcomes.
+     The distribution of positions across PPS’ central office is
+     similar to the median distribution of comparison districts
+                                                          Leadership & Management Staffing Distribution by ERS Position Type
+
+(Exec) Director                     4%               3%                7%                                  8%                                 7%          5%           8%           6%           4%           4%
+                                                                                                                            14%
+Coordinator/Manager
+Individual Contributor                                                                                                                                   27%          23%                                    27%
+                                   34%              34%                                                                                       30%
+                                                                      34%                                 34%                                                                                   42%
+Sec/Clerk/Other Admin
+                                                                                                                            35%                                                    57%
+                                                                                                                                                                      26%
+                                                                                                                                                         40%
+                                                                                                                                                                                                             49%
+                                   50%              46%               44%                                 42%                                 50%
+                                                                                                                            42%                                                                 49%
+                                                                                                                                                                      43%          27%
+                                                                                                                                                         27%
+                                                    16%               15%                                 16%                                                                                                20%
+                                   12%                                                                                       8%               13%                                  10%           5%
+                                Portland          Portland          Median                             District A        District B       District C   District D   District E   District F   District G   District H
+                                                   2025
+          K-12
+                                  40K              41K               45K                               24K               30K               42K         44K          46K          49K          64K          75K
+       Enrollment
+       Source: Budgeted Staffing and School Enrollment Files by District                                                                                                                                                13
+       Note: This excludes a few central office positions, specifically Principal Supervisors, which make up a small percentage of L&M staffing
+    In unadjusted FTE, PPS’s plan for the top 3 layers of
+    management would be lower than all but one comparison
+                                                                                                   (Exec) Director FTE
+                                                                                           (excluding Superintendent, raw FTE)
+                                                                                                                               40
+
+
+
+
+                  Planned ratio for 2027                                                                                                                                                                           25
+
+                                                                                                                                                                   20                                 19
+                                                                         16.5
+                                                                                                              14                                 13
+                                       11                11                                                                                                                         12
+                      9                                                                                                                                                                                                          9
+
+
+
+
+                 Portland          Portland         Portland           Median                            District A        District B       District C        District D        District E         District F   District G   District H
+                  2027              2026             2025
+   K-12
+                                       40K               41K                45K                             24K              30K               42K              44K              46K                49K          64K         75K
+Enrollment
+      Source: Budgeted Staffing and School Enrollment Files by District
+                                                                                                                                                                                                                                          14
+      Note: Ratio is unadjusted (Exec) Director FTE, excluding the superintendent, per superintendent. Median is the median of the eight comparison districts. Portland 2027 is a planned ratio.
+ PPS has one more layer of management between principals
+ and the superintendent than these three west-coast systems
+                                                                                District Superintendent
+
+       Portland PS                                                 Seattle PS                                          Oakland Unified SD                                     San Francisco SD
+
+
+     Senior Chief,
+      Academics
+                                                                 Associate                                                                                                      Deputy Supt,
+                                                                                                                       Chief Academic Officer
+                                                               Superintendent                                                                                                Educational Services
+
+   Chief of Schools
+                                                               Regional Exec.                                               Deputy Network
+                                                                                                                                                                             Executive Directors
+                                                                 Directors                                                  Superintendents
+Senior Directors, Instr.
+     Leadership
+
+
+
+
+                                                                                       School Principals
+
+   Source: Seattle, Oakland, and San Franscisco publicly available organizational charts; selected as similarly sized west-coast comparison districts for deeper analysis.                          15
+The role of Principal Supervisors is an important leverage point
+between central office and schools, with a research-backed ratio
+                                                                                     Ratio of Principals to Principal Supervisors
+Common Practice                                                                                                                                                                                                        20
+   12 to 20
+                                                                                                                                                                              17
+                                                                                                         16                16
+                               14                                                                                                                                14
+                                                                    13
+                                                                                                                                       12                                                               12
+Best Practice <12                                                                                                                                                                                                      12
+                                                  11
+                                                                                                                                                    10                                      9
+
+
+
+
+                           Portland           Portland           Median                             District A         District B   District C   District D   District E   District F   District G   District H
+                                               2025
+                                                                                                                                                                                                                  16
+        Sources: Budgeted Staffing and School Enrollment Files by District; Wallace Foundation, Principal Supervisor Initiative
+Among large urban districts nationally, PPS has one of the highest
+shares of elementary schools under 350 students
+
+                                                    Rate of Small Elementaries in Large Urban Districts in the US
+100%
+                                                                            (SY2022-23)
+
+90%
+
+80%
+
+70%                                                                                                                                                             Portland 26-27
+
+60%                          Portland 22-23
+
+50%
+
+40%
+
+30%
+
+20%
+
+10%
+
+ 0%
+
+  Source: NCES Enrollment Data (SY22-23)
+                                                                                                                                                                                 17
+  Note: elementaries with less than 350 students are considered small; districts included are in urban settings and each have at least 40 traditional schools
+  School-based staffing in PPS schools was reduced by 5% since SY25-
+  26 and is a proportionally larger share of total staff in PPS
+ Overall staffing levels are 12% lower
+     in PPS than the median of                                                     School-Based Staff FTE / Average School Size
+         comparison districts
+           2025 to          Median to
+                                                                                            School Reported and School-on-Central Staff
+            2026             2026                                                                             58
+                                                                                                                           56
+           -5%                  -9%                                                                                                                                            53
+                                             50                                                                                         51                        50
+                      48                                                                                                                             49                                     47
+  46                                                                                      44
+
+
+
+
+Portland          Portland               Median                                      District A            District B   District C   District D   District E   District F   District G   District H
+ 2026              2025
+
+       Source: Budgeted Staffing and School Enrollment Files by District
+                                                                                                                                                                                                 18
+       Note: Bars include both school-reported and school-on-central staff (see slide 7 for definitions)
+Thank you.
+
+   CONFIDENTIAL PRESENTATION   19
+Appendix
+Weighted Median Methodology
+
+  Because medians represent the middle value of a distribution (as opposed to the true average or a total sum) and are
+  calculated independently of each other, when we look within subcategories, medians do not sum to 100%. To ensure
+  consistency and accuracy we apply transformations to arrive at weighted medians.
+
+                                100.0                                                   85.0
+   95.0
+                                15.8                                                                              Subcategory
+   15.0                                                                   70.0          20.0         70.0
+                                                                                                                  Scaling:
+                                             Percentage Scaling:                                                  Ensures that values
+                                             Ensures that values                                     16.5
+                                                                                                                  align with the total of
+                                42.1         align with a total of                                                the parent category
+   40.0                                                                                 25.0
+                                             100%
+                                                                                                     20.6         W. Med = Median /
+                                             W. Med = Median /                                                    Sum of Medians *
+                                             Sum of Medians                                                       Parent Category
+   20.0                         21.1
+                                                                                        40.0
+                                                                                                     32.9
+                                                   A      C                                                             X       Z
+   20.0                         21.1               B      D                                                             Y
+
+ Median                    Weighted Median                           Parent Category   Median   Weighted Median
+                                                                                                                                            21
+Source: Constructed Data
+What data is included in this presentation?
+
+• This report looks only at staffing data and therefore does not include any non-personnel spending
+• Note: PPS data is from SY26-27; comparison data is from SY25-26.
+• This report looks at data from all funds, including grant funds
+• To support meaningful comparison across districts, this analysis focuses on district-managed staff, where staffing
+    decisions are most directly under leadership control. As part of this focus, we intentionally excluded staffing areas
+    where differences are largely driven by structural factors or alternative service delivery models, including:
+          - Charters or non-public programs
+          - Pre-k & adult education programs
+          - Operations staffing (custodial, maintenance, security, transportation, food services)
+          - After-school programs (i.e., Coaches)
+          - Substitute teachers/aides
+
+• For school level analyses only, to ensure comparability, we additionally excluded any staff and students at
+   alternative schools.
+                                                                                                                       22
+ How were comparison districts selected?
+Of the 30+ districts ERS has partnered with to complete similar analyses, we
+selected eight urban districts that were most comparable across four
+dimensions that drive the biggest patterns in resource use:                                       Insights for this report
+
+• Time period: Given fluctuations in federal and state funding levels over           In this report, all data is from SY25-26 or SY26-
+  time, the year of data can have a significant impact on overall staffing levels.   27 budgets.
+
+• Student demographics: Poverty levels, English language learner status,             Median of comparison district poverty and special
+  and Special Education rates all impact overall staffing levels and                 education rates are similar to PPS
+  composition of staff.
+
+• District size: Larger systems can experience some economies of scale in            This trend does not drive the biggest variations in
+  central office services.                                                           central office size among this group.
+
+• School size: Small schools can drive significant additional resource use           PPS has a similar average school size to
+  both at the school level, and at central office where certain functions might      comparison districts in this dataset.
+  vary based on overall # of schools.
+
+                                                                                                                                           23
+  ERS codes central office org structures as follows to ensure
+  apples to apples comparisons across systems
+
+                                                       (Exec) Director
+                      Includes the superintendent, their direct reports, and the next layer of management.        Sec/Clerk/Other
+                      Examples: Superintendent, Executive Director of Finance, Chief of Communications                Admin
+                                                                                                                 Individuals who support the
+                                                                                                                     central office through
+                                                                                                                  administrative support and
+                                                                                                                   clerical work. Examples:
+               Coordinator/Manager                                        Principal Supervisor                     Administrative Assistant,
+ Anyone with Coordinator, Manager, Supervisor, or Director in                                                         Clerical Personnel
+                                                                        Individuals who directly supervise and
+their title, but is not in the top 3 levels of leadership. Examples:
+                                                                         support principals. Examples: Senior
+   Financial Operations Managers, Assistant Directors, RAA
+                                                                         Directors of Instructional Leadership
+                          Testing Coordinators
+
+
+
+              Individual Contributor
+Includes diverse support roles from a variety of functionalities
+  not captured by other position types. Examples: Business
+            Operations Analysts, HR Associates
+                                                                                                                                               24
+

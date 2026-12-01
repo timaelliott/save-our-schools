@@ -1,0 +1,265 @@
+Recommendation and Amendments - Summary By Change Type 11.30.26
+Documents 001-018
+
+Modeling Demand is determined by how connected the proposed change is to other schools or regions and if
+there are multiple proposals impacting a school site. If there are multiple proposals that are suggesting
+different changes then additional information is needed.
+.
+Schools Closures and Mergers
+     ●​ Two schools has no specific changes in the amendments regarding closing and merging (Irvington and
+        Sabin)
+     ●​ One additional school Buckman closes and the amendments identity multiple merging schools and
+        boundary changes
+     ●​ The remaining seven schools are mentioned in multiple proposals and require more clarity
+
+
+                            Change in                                                      Modeling
+       School                                Type of Change
+                            Amendments                                                     Demand
+                                             Multiple proposals and conflicting, stay      Need additional
+ 1     Beach E.S.           Yes
+                                             open or close, DLI                            information
+                                             School closes, and in multiple proposals      Need additional
+ 2     Buckman E.S.         Yes
+                                             school it merges with changes.                information
+                                             Multiple proposals, school it merges with     Need additional
+ 3     Creston E.S.         Yes
+                                             changes or school remains open                information
+                                             The school continues to merge with
+ 4     Irvington E.S.       No               Beverly Cleary and the amendment
+                                             suggests boundary change.
+                                             Multiple and conflicting, changes school it
+                                                                                           Need additional
+ 5     Lewis E.S.           Yes              merges with, stays open and receives
+                                                                                           information
+                                             students from Duniway
+                                                                                           Need additional
+ 6     Marysville E.S.      Yes              Remain Open
+                                                                                           information
+                                                                                           Need additional
+ 7     Peninsula E.S.       Yes              Multiple proposals, remains open or close
+                                                                                           information
+       Rose City Park                        Multiple proposals and conflicting remains
+ 8                          Yes                                                            Moderate
+       E.S.                                  open or closes
+ 9     Sabin E.S.           No
+                                             Multiple and conflicting, stays open in       Need additional
+ 10    Woodmere E.S.        Yes
+                                             merger with Whitman                           information
+Grade Level Reconfigurations
+    ●​ Five of the eight grade level reconfigurations are supported
+    ●​ Two (Sunnyside and Chávez) are mentioned in many proposals with different configurations
+    ●​ One (MLC) has a phased change
+                               Change in                                                         Modeling
+     School                                       Type of change
+                               Amendments                                                        Demand
+1    Beverly Cleary E.S.       No
+     Bridger Creative
+2                              No                 Questions about lottery not grade level
+     Science E.S.
+                                                                                                 Need
+                                                  Stays a K-8, multiple and conflicting
+3    César Chávez E.S.         Yes                                                               additional
+                                                  proposals
+                                                                                                 information
+4    Faubion E.S.              No
+                                                  Is mentioned in potential boundary change
+5    Laurelhurst E.S.          No
+                                                  with Buckman
+     Metropolitan Learning
+6                              Yes                Phase grade level change                       Low
+     Center K-8
+     Sunnyside
+7                              Yes                Remain K8                                      High
+     Environmental E.S.
+8    Vernon E.S.               No                 Boundary exception with Beaumont               Moderate
+
+
+
+Program Moves
+    ●​   K5 location of DLI for Spanish is impacted in north, northeast and southeast for different reasons
+    ●​   K5 Mandarin location in question
+    ●​   K5 Vietnamese location dependent on Rose City Park
+    ●​   Middle school dual language proposals affect the north and northeast regions
+                              Change in                                                               Modeling
+         School                                Type of Change
+                              Amendment                                                               Demand
+                                                                                                      Need
+1        Atkinson E.S.        Yes              Multiple proposals and conflicting                     additional
+                                                                                                      information
+                                                                                                      Need
+2        Beach E.S.           Yes              Multiple proposals, with some retaining DLI            additional
+                                                                                                      information
+                                                                                                      Need
+3        Beaumont M.S.        Yes              Multiple and conflicting.                              additional
+                                                                                                      information
+                                                                                                      Need
+         César Chávez
+4                             Yes              Multiple and conflicting, K5 Spanish DLI, remain K8    additional
+         E.S.
+                                                                                                      information
+5        Clark E.S.           Yes              Multiple changes proposed                              Need
+                        Change in                                                    Modeling
+     School                         Type of Change
+                        Amendment                                                    Demand
+                                                                                     additional
+                                                                                     information
+                                                                                     Need
+6    Creston E.S.       Yes         Multiple changes proposed                        additional
+                                                                                     information
+7    Forest Park E.S.   Yes         Do not move Odyssey to Forest Park               Low
+                                                                                     Need
+8    George M.S.        Yes         Multiple changes proposed.                       additional
+                                                                                     information
+                                    Deaf and hard of hearing program does not move
+9    Glencoe E.S        Yes                                                          Low
+                                    from Creston
+                                                                                     Need
+                                    Pause and study solution for K5 Spanish DLI in
+10   James John E.S.    Yes                                                          additional
+                                    north Portland
+                                                                                     information
+                                                                                     Need
+11   Lent E.S.          Yes         Pause Spanish DLI hub for air quality testing    additional
+                                                                                     information
+     Ockley Green
+12                      Yes         Spanish DLI remains for 2027-28                  Moderate
+     M.S.
+13   Odyssey K-8        Yes         No change to location - leave where it is        Low
+                                                                                     Need
+14   Rigler E.S.        Yes         Multiple proposals                               additional
+                                                                                     information
+                                                                                     Need
+     Rose City Park
+15                      Yes         Multiple and conflicting                         additional
+     E.S.
+                                                                                     information
+     Roseway Heights
+16                      Yes         Beaumont phases to Roseway for Spanish DLI       Low
+     M.S.
+                                                                                     Need
+17   Scott E.S.         Yes         Multiple proposals                               additional
+                                                                                     information
+                                                                                     Need
+18   Sitton E.S.        Yes         Multiple proposals                               additional
+                                                                                     information
+19   Vestal E.S.        Yes         Does not receive students from Rose City Park    Moderate
+                                                                                     Need
+20   Woodstock E.S.     Yes         Determine where Mandarin hub goes                additional
+                                                                                     information
+Boundary Changes
+   ●​ Most of the boundaries that are unchanged are at the middle and high school levels
+   ●​ Most of the changes are in the southeast or north
+   ●​ Most of the changes are connected to clusters of schools:
+          ○​ Rigler, Scott and Rose City Park in the northeast
+          ○​ Abernethy, Sunnyside Environmental, and Buckman in the southeast
+          ○​ Atkinson, Creston, Kelly and Lent in the southeast
+          ○​ Lewis, Woodstock, Duniway and Llewellyn in the southeast
+          ○​ Numerous schools in the north, primarily in the Roosevelt attendance area
+                              Change in                                                      Modeling
+       School                                 Type of Change
+                              Amendment                                                      Demand
+                                                                                             Need
+                                              Multiple changes proposed including
+   1   Abernethy E.S.         Yes                                                            additional
+                                              boundary review
+                                                                                             information
+                                                                                             Need
+                                              Multiple proposals receiving from Marysville
+   2   Arleta E.S.            Yes                                                            additional
+                                              or Creston
+                                                                                             information
+   3   Astor K-8              Yes             Remain with current boundary                   Low
+                                                                                             Need
+   4   Atkinson E.S.          Yes             Multiple changes proposed                      additional
+                                                                                             information
+                                              Mentioned in temporary Harriet Tubman
+   5   Beaumont M.S.          Yes                                                            Moderate
+                                              boundary exception for Vernon
+   6   Beverly Cleary E.S.    No
+                                                                                             Need
+                                              Multiple changes proposed connected to
+   7   Brentwood M.S.         Yes                                                            additional
+                                              Lent, Lewis and Woodstock
+                                                                                             information
+                                                                                             Need
+   8   César Chávez E.S.      Yes             Multiple changes proposed                      additional
+                                                                                             information
+                                                                                             Need
+   9   Chief Joseph E.S.      Yes             Depends on Beach proposals                     additional
+                                                                                             information
+  10   Cleveland H.S.         No
+                                                                                             Need
+  11   Duniway E.S.           Yes             Depends on Lewis decision                      additional
+                                                                                             information
+  12   Faubion E.S.           Yes             Tied to Astor boundary pause                   Low
+  13   Franklin H.S.          No
+                                                                                             Need
+  14   George M.S.            Yes             Tied to decision regarding Chavez              additional
+                                                                                             information
+                           Change in                                               Modeling
+     School                            Type of Change
+                           Amendment                                               Demand
+                                       Boundary exception from Vernon middle
+15   Harriet Tubman M.S.   Yes                                                     Moderate
+                                       grades
+16   Harrison Park M.S.    No
+                                                                                   Need
+                                       Multiple proposals, Sunnyside remaining a
+17   Hosford M.S.          Yes                                                     additional
+                                       K8
+                                                                                   information
+18   Jefferson H.S.        Yes         Tied to Astor boundary pause                Low
+                                                                                   Need
+                                       Tied to decisions regarding Creston and
+19   Kellogg M.S.          Yes                                                     additional
+                                       Sunnyside
+                                                                                   information
+                                                                                   Need
+20   Kelly E.S.            Yes         Depends on Lent changes                     additional
+                                                                                   information
+                                                                                   Need
+21   Lent E.S.             Yes         Multiple proposals                          additional
+                                                                                   information
+                                                                                   Need
+22   Llewellyn E.S.        Yes         Depends on Lewis                            additional
+                                                                                   information
+23   McDaniel H.S.         No
+     Dr. Martin Luther
+24                         No
+     King Jr. E.S.
+25   Mt. Tabor M.S.        No
+                                                                                   Need
+                                       Tied to decision regarding Peninsula and
+26   Ockley Green M.S.     Yes                                                     additional
+                                       Rosa Parks
+                                                                                   information
+27   Roosevelt H.S.        Yes         Tied to Astor boundary pause                Low
+                                                                                   Need
+28   Rosa Parks E.S.       Yes         Multiple proposals and conflicting          additional
+                                                                                   information
+                                                                                   Need
+29   Scott E.S.            Yes         Multiple proposals and conflicting          additional
+                                                                                   information
+                                                                                   Need
+     Sunnyside                         Depends on if stays K8 and if merges with
+30                         Yes                                                     additional
+     Environmental E.S.                Buckman
+                                                                                   information
+                                                                                   Need
+31   Whitman E.S.          Yes         Depends on closure of Woodmere              additional
+                                                                                   information
+Other considerations:
+   ●​ Use of closed buildings
+   ●​ Change to focus option lottery process and grade level entry
+   ●​ Convening of committees to look at dual language immersion, enrollment
+   ●​ Annual reporting of enrollment trends
+   ●​ Incorporate sustainable school model into strategic planning efforts
+   ●​ Refer bond and facilities investments to FIO committee for K-8 schools receiving more than 100
+       students
+   ●​ Policy - Equity in Enrollment and Focus Option Policy
+   ●​ Use of merger not closure in language
+   ●​ Packing and sorting to start after the 2026-27 school year ends
+   ●​ District boundary reviews in southwest, Buckman
+   ●​ Specific boundary changes or flexible processes
+

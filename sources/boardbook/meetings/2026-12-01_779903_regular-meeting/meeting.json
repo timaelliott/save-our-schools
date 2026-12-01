@@ -1,0 +1,299 @@
+{
+ "meeting_id": "779903",
+ "date": "2026-12-01",
+ "slug": "regular-meeting",
+ "heading": "December 1, 2026 at 6:00 PM - Regular Meeting",
+ "meeting_type": "Regular",
+ "location": "Benson High School",
+ "cancelled": false,
+ "videos": [],
+ "agenda_url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=779903",
+ "minutes_url": null,
+ "supplementals_url": null,
+ "folder": "sources/boardbook/meetings/2026-12-01_779903_regular-meeting",
+ "agenda_items": [
+  {
+   "agenda_item_id": "19173681",
+   "title": "1. 6:00 pm - Call to Order / Opening",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173892",
+   "title": "2. 6:05 pm - Board Leadership Intention",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173682",
+   "title": "3. 6:10 pm - Superintendent's Report",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173683",
+   "title": "4. 6:15 pm - Student Representative's Report",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173684",
+   "title": "5. 6:20 pm - Student and Public Comment",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173685",
+   "title": "6. 6:50 pm - Comments from our Union Partners",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173687",
+   "title": "7. 7:00 pm - Consent Agenda: Resolution 7403",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19176286",
+   "title": "7.(a) Adoption of the Minutes (Resolution 7403)",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14723819",
+     "name": "Resolution 7403 - Adoption of the Minutes",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14723819",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14723819?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173845",
+   "title": "8. 7:05 pm - Update: Span of Control",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14724065",
+     "name": "Span of Control Memo",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14724065",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14724065?org=915"
+    },
+    {
+     "document_id": "14724060",
+     "name": "Presentation",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14724060",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14724060?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19189449",
+   "title": "9. 7:35 pm - Resolution to Reschedule the Rightsizing Vote (Resolution 7404)",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14732214",
+     "name": "Reso 7404 -to Reschedule the Rightsizing Vote (Engelsman)",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14732214",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14732214?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19176287",
+   "title": "10. 7:55 pm - Discussion: Rightsizing",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14734258",
+     "name": "Summary of Proposed Changes 11.30.26",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14734258",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14734258?org=915"
+    },
+    {
+     "document_id": "14732267",
+     "name": "Proposed Amendments 26-11-30",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14732267",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14732267?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19176217",
+   "title": "11. 9:15 pm - First Reading: Revisions to 4.50.030-P Complaint Policy",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14723682",
+     "name": "Complaint Policy Staff Report",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14723682",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14723682?org=915"
+    },
+    {
+     "document_id": "14723681",
+     "name": "4.50.030-P Complaint Policy Redline",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14723681",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14723681?org=915"
+    },
+    {
+     "document_id": "14723680",
+     "name": "4.50.030-P Complaint Policy Clean Copy",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14723680",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14723680?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19189433",
+   "title": "12. 9:20 pm - Resolution to Authorize Independent Fact-Finding Regarding the Use of Non-PPS-Approved Messaging Platforms by PPS Board Members (Resolution 7405)",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14732206",
+     "name": "Reso 7405 - Resolution to Authorize Independent Fact-Finding Regarding the Use of Non-PPS-Approved Messaging Platforms by PPS Board Members",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14732206",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14732206?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173709",
+   "title": "13. 9:25 pm - Resolution to Support Amending the OSBA 2024 Bylaws (Resolution 7402)",
+   "depth": 0,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14722123",
+     "name": "Reso 7402 - to Support Amending the OSBA 2024 Bylaws",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722123",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722123?org=915"
+    },
+    {
+     "document_id": "14722128",
+     "name": "Proposed Amendments to the 2024 OSBA Bylaws",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722128",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722128?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173714",
+   "title": "14. 9:30 pm - OSBA Board of Directors Elections",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173716",
+   "title": "14.(a) Board of Directors Position 17",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173801",
+   "title": "14.(a)(i) Katrina Doughty",
+   "depth": 1,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14722108",
+     "name": "Katrina Doughty Nomination",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722108",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722108?org=915"
+    },
+    {
+     "document_id": "14722110",
+     "name": "Katrina Doughty Questionnaire and Resume",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722110",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722110?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173808",
+   "title": "14.(a)(ii) Kris Howatt",
+   "depth": 1,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14722113",
+     "name": "Kris Howatt Nomination",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722113",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722113?org=915"
+    },
+    {
+     "document_id": "14722114",
+     "name": "Kris Howatt Questionnaire and Resume",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722114",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722114?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173717",
+   "title": "14.(b) Board of Directors Position 19",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173819",
+   "title": "14.(b)(i) Jos\u00e9 Gamero-Georgeson",
+   "depth": 1,
+   "description": "",
+   "attachments": [
+    {
+     "document_id": "14722115",
+     "name": "Jose\u00b4 Gamero-Georgeson Nomination",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722115",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722115?org=915"
+    },
+    {
+     "document_id": "14722116",
+     "name": "Jose\u00b4 Gamero-Georgeson Questionnaire and Resume",
+     "viewer_url": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/915?file=14722116",
+     "download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14722116?org=915"
+    }
+   ]
+  },
+  {
+   "agenda_item_id": "19173688",
+   "title": "15. 9:40 pm - Other Business, Committee Referrals, and Future Agenda Items",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173689",
+   "title": "16. 9:45 pm - Adjourn",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  },
+  {
+   "agenda_item_id": "19173686",
+   "title": "17. Board Committee and Conference Reports Audit Committee Facilities Improvement Oversight Committee Policy Committee Teaching, Learning, & Enrollment Committee Intergovernmental Affairs Committee",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  }
+ ],
+ "public_notice_files": [],
+ "public_notice_document_id": "14725905",
+ "public_notice_pdf": "sources/boardbook/meetings/2026-12-01_779903_regular-meeting/public_notice_14725905.pdf",
+ "public_notice_download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14725905?org=915"
+}

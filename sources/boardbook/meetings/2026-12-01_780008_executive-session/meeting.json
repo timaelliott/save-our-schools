@@ -1,0 +1,27 @@
+{
+ "meeting_id": "780008",
+ "date": "2026-12-01",
+ "slug": "executive-session",
+ "heading": "December 1, 2026 at 5:00 PM - Executive Session",
+ "meeting_type": "Closed",
+ "location": "Benson High School",
+ "cancelled": false,
+ "videos": [],
+ "agenda_url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=780008",
+ "minutes_url": null,
+ "supplementals_url": null,
+ "folder": "sources/boardbook/meetings/2026-12-01_780008_executive-session",
+ "agenda_items": [
+  {
+   "agenda_item_id": "19177753",
+   "title": "1. ORS 192.660(2)(f), ORS 192.355(9), and ORS 40.225, to consider information or records that are exempt by law from public inspection because they are privileged attorney-client communications.",
+   "depth": 0,
+   "description": "",
+   "attachments": []
+  }
+ ],
+ "public_notice_files": [],
+ "public_notice_document_id": "14725848",
+ "public_notice_pdf": "sources/boardbook/meetings/2026-12-01_780008_executive-session/public_notice_14725848.pdf",
+ "public_notice_download_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14725848?org=915"
+}

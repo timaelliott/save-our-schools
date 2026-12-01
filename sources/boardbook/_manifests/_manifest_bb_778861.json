@@ -1,0 +1,35 @@
+[
+ {
+  "path": "boardbook/meetings/2026-11-19_778861_public-listening-sessions/agenda.html",
+  "url": "/Public/Agenda/915?meeting=778861",
+  "final_url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=778861",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 37567,
+  "error": "",
+  "fetched_at": "2026-12-01T17:43:15Z",
+  "title": "agenda"
+ },
+ {
+  "path": "boardbook/meetings/2026-11-19_778861_public-listening-sessions/public_notice.html",
+  "url": "/Public/PublicNotice/915?meeting=778861",
+  "final_url": "https://meetings.boardbook.org/Documents/CustomPublicNoticeForMeeting/915?meeting=778861",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 32830,
+  "error": "",
+  "fetched_at": "2026-12-01T17:43:16Z",
+  "title": "public_notice"
+ },
+ {
+  "path": "boardbook/meetings/2026-11-19_778861_public-listening-sessions/public_notice_14704191.pdf",
+  "url": "/Documents/DownloadPDF/14704191?org=915",
+  "final_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14704191?org=915",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bytes": 196806,
+  "error": "",
+  "fetched_at": "2026-12-01T17:43:17Z",
+  "title": "public_notice pdf"
+ }
+]

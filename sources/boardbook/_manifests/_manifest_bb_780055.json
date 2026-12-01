@@ -1,0 +1,47 @@
+[
+ {
+  "path": "boardbook/meetings/2026-12-02_780055_teaching-learning-and-enrollment-committee-meeting/agenda.html",
+  "url": "/Public/Agenda/915?meeting=780055",
+  "final_url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=780055",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 42550,
+  "error": "",
+  "fetched_at": "2026-12-01T17:42:35Z",
+  "title": "agenda"
+ },
+ {
+  "path": "boardbook/meetings/2026-12-02_780055_teaching-learning-and-enrollment-committee-meeting/public_notice.html",
+  "url": "/Public/PublicNotice/915?meeting=780055",
+  "final_url": "https://meetings.boardbook.org/Documents/CustomPublicNoticeForMeeting/915?meeting=780055",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 32918,
+  "error": "",
+  "fetched_at": "2026-12-01T17:42:36Z",
+  "title": "public_notice"
+ },
+ {
+  "path": "boardbook/meetings/2026-12-02_780055_teaching-learning-and-enrollment-committee-meeting/public_notice_14732274.pdf",
+  "url": "/Documents/DownloadPDF/14732274?org=915",
+  "final_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14732274?org=915",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bytes": 221059,
+  "error": "",
+  "fetched_at": "2026-12-01T17:42:38Z",
+  "title": "public_notice pdf"
+ },
+ {
+  "path": "boardbook/meetings/2026-12-02_780055_teaching-learning-and-enrollment-committee-meeting/attachments/14732273_2026-27_Fall_i-Ready_Board_Report.pdf",
+  "url": "/Documents/DownloadPDF/14732273?org=915",
+  "final_url": "https://meetings.boardbook.org/Documents/DownloadPDF/14732273?org=915",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bytes": 324787,
+  "error": "",
+  "fetched_at": "2026-12-01T17:42:39Z",
+  "title": "2026-27 Fall i-Ready Board Report",
+  "found_on": "3. iReady Fall Data + Charter Schools"
+ }
+]
