@@ -1,0 +1,148 @@
+{
+ "description": "OpenStreetMap shops, food & drink amenities and food/drink crafts within 1,750 m of the ten elementary schools recommended for closure (Nov 13, 2026). Pulled with the Overpass API; filtered to 1 mile in analysis.",
+ "license": "Data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+ "school_points": {
+  "Beach": {
+   "address": "1710 N HUMBOLDT ST",
+   "lat": 45.558234,
+   "lon": -122.685781,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Peninsula": {
+   "address": "8125 N EMERALD AVE",
+   "lat": 45.581899,
+   "lon": -122.700534,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Sabin": {
+   "address": "4013 NE 18TH AVE",
+   "lat": 45.551673,
+   "lon": -122.647509,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Buckman": {
+   "address": "320 SE 16TH AVE",
+   "lat": 45.520286,
+   "lon": -122.64869,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Creston": {
+   "address": "4701 SE BUSH ST",
+   "lat": 45.495412,
+   "lon": -122.614635,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Irvington": {
+   "address": "1320 NE BRAZEE ST",
+   "lat": 45.54026,
+   "lon": -122.652025,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Lewis": {
+   "address": "4401 SE EVERGREEN ST",
+   "lat": 45.474027,
+   "lon": -122.617841,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Marysville": {
+   "address": "7733 SE RAYMOND ST",
+   "lat": 45.486897,
+   "lon": -122.583489,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Woodmere": {
+   "address": "7900 SE DUKE ST",
+   "lat": 45.4751,
+   "lon": -122.582142,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  },
+  "Rose City Park": {
+   "address": "2334 NE 57TH AVE",
+   "lat": 45.539375,
+   "lon": -122.603606,
+   "source": "City of Portland BDS_Address point, https://www.portlandmaps.com/arcgis/rest/services/Public/BDS_Address/MapServer/0"
+  }
+ },
+ "files": [
+  {
+   "file": "overpass_Beach.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.558234,-122.685781)[\"shop\"];nwr(around:1750,45.558234,-122.685781)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.558234,-122.685781)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:33:34Z",
+   "osm_base_timestamp": "2026-12-02T17:32:27Z",
+   "elements": 278
+  },
+  {
+   "file": "overpass_Buckman.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.520286,-122.64869)[\"shop\"];nwr(around:1750,45.520286,-122.64869)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.520286,-122.64869)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:35:16Z",
+   "osm_base_timestamp": "2026-12-02T17:33:28Z",
+   "elements": 913
+  },
+  {
+   "file": "overpass_Creston.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.495412,-122.614635)[\"shop\"];nwr(around:1750,45.495412,-122.614635)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.495412,-122.614635)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:35:30Z",
+   "osm_base_timestamp": "2026-12-02T17:34:28Z",
+   "elements": 369
+  },
+  {
+   "file": "overpass_Irvington.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.54026,-122.652025)[\"shop\"];nwr(around:1750,45.54026,-122.652025)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.54026,-122.652025)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:35:43Z",
+   "osm_base_timestamp": "2026-12-02T17:34:28Z",
+   "elements": 428
+  },
+  {
+   "file": "overpass_Lewis.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.474027,-122.617841)[\"shop\"];nwr(around:1750,45.474027,-122.617841)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.474027,-122.617841)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:36:00Z",
+   "osm_base_timestamp": "2026-12-02T17:34:28Z",
+   "elements": 98
+  },
+  {
+   "file": "overpass_Marysville.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.486897,-122.583489)[\"shop\"];nwr(around:1750,45.486897,-122.583489)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.486897,-122.583489)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:37:08Z",
+   "osm_base_timestamp": "2026-12-02T17:35:28Z",
+   "elements": 380
+  },
+  {
+   "file": "overpass_Peninsula.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.581899,-122.700534)[\"shop\"];nwr(around:1750,45.581899,-122.700534)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.581899,-122.700534)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:33:51Z",
+   "osm_base_timestamp": "2026-12-02T17:32:27Z",
+   "elements": 107
+  },
+  {
+   "file": "overpass_Rose_City_Park.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.539375,-122.603606)[\"shop\"];nwr(around:1750,45.539375,-122.603606)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.539375,-122.603606)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:37:38Z",
+   "osm_base_timestamp": "2026-12-02T17:36:27Z",
+   "elements": 299
+  },
+  {
+   "file": "overpass_Sabin.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.551673,-122.647509)[\"shop\"];nwr(around:1750,45.551673,-122.647509)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.551673,-122.647509)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:34:30Z",
+   "osm_base_timestamp": "2026-12-02T17:33:28Z",
+   "elements": 407
+  },
+  {
+   "file": "overpass_Woodmere.json",
+   "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+   "query": "[out:json][timeout:90];(nwr(around:1750,45.4751,-122.582142)[\"shop\"];nwr(around:1750,45.4751,-122.582142)[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|biergarten|food_court|marketplace)$\"];nwr(around:1750,45.4751,-122.582142)[\"craft\"~\"^(brewery|winery|distillery|bakery|confectionery)$\"];);out center tags;",
+   "fetched_at": "2026-12-02T17:37:22Z",
+   "osm_base_timestamp": "2026-12-02T17:36:27Z",
+   "elements": 218
+  }
+ ]
+}
