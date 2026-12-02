@@ -5,6 +5,7 @@ Built Dec 2, 2026 to gauge the local economic footprint around the ten elementar
 **Data**
 - [`data/closure_schools_nearby_businesses_osm.csv`](../data/closure_schools_nearby_businesses_osm.csv): one row per school × business (2,896 rows; 2,542 distinct businesses). Columns: school, school address and lat/lng, business name, lat/lng, address, type (OSM tag), category, size class, brand, straight-line distance in miles, OSM link, website, and the other closure schools the business is also within a mile of.
 - [`data/closure_schools_nearby_businesses_summary.csv`](../data/closure_schools_nearby_businesses_summary.csv): counts per school.
+- Map (PDF, 11 pages: overview + one page per school): [`maps/closure_schools_business_map.pdf`](../maps/closure_schools_business_map.pdf), built by `tools/closure_business_map.py`.
 - Raw pulls and query text: `sources/osm/2026-12-02_closure_school_businesses/` (OpenStreetMap via the Overpass API, data as of 2026-12-02 17:3x UTC; ODbL). Rebuild with `python3 tools/closure_school_businesses.py`.
 
 **Method**
